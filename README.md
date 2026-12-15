@@ -33,6 +33,10 @@ Android only, for now. Your phone will ask you to confirm before it installs —
 
 There's a friendlier version of this page, with install instructions, at **[play.creativityhacker.ca](https://play.creativityhacker.ca/downloads/maranga)**.
 
+### Keep it updated with Obtainium
+
+[Obtainium](https://obtainium.imranr.dev/) is a free Android app that installs apps straight from their release pages and tells you when there's an update. If you have it, **[tap here to add Maranga](https://play.creativityhacker.ca/maranga/get/obtainium)**, or add this repository's address by hand: https://github.com/CreativityHacker/maranga. No settings to change. Obtainium skips pre-releases by default, so it only ever offers you the stable build.
+
 ### Verify what you're installing
 
 Every release is signed with the same key. Before you install, you can check that the APK you downloaded is the one I built:
