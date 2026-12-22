@@ -4,6 +4,8 @@
 
 <p align="center"><em>A word game from Creativity Hacker.</em></p>
 
+<p align="center"><strong><a href="https://youtu.be/N87il-XZ390">Watch the teaser video →</a></strong></p>
+
 ---
 
 ## The game
